@@ -5,7 +5,7 @@
     <classes>
       <class name="RESTApi.Request">
         <methods>
-          <include name="getUserTest"/>
+          <include name="postuser"/>
         </methods>
       </class> <!-- RESTApi.Request -->
     </classes>
